@@ -2,11 +2,21 @@
   "name": "honeychain",
   "private": true,
   "version": "0.1.0",
-  "workspaces": ["apps/*", "backend/*", "shared/*"],
+  "workspaces": [
+    "apps/*",
+    "backend/*",
+    "shared/*"
+  ],
   "scripts": {
     "dev": "npm --workspace @honeychain/web run dev",
+    "dev:auth": "npm --workspace @honeychain/auth-service run start:dev",
     "build": "npm --workspace @honeychain/web run build",
     "lint": "npm --workspace @honeychain/web run lint"
   },
-  "engines": { "node": ">=20" }
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "caniuse-lite": "1.0.30001700"
+  }
 }
